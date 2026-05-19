@@ -1,0 +1,20 @@
+{
+    "home": {
+    "siteTitle": "Добредојдовте на Букирај.мк",
+
+    "tabs": {
+      "user": "Register as User",
+      "business": "Register as Business Owner"
+    },
+    "user": {
+      "title": "Discover and Book with Ease",
+      "desc": "Find trusted businesses near you, book services instantly, and manage everything in one place.",
+      "cta": "Get Started as User"
+    },
+    "business": {
+      "title": "Grow Your Business",
+      "desc": "Reach more customers, manage bookings effortlessly, and showcase your services on our platform.",
+      "cta": "Get Started as Business Owner"
+    }
+}
+  }
